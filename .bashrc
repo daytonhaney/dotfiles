@@ -8,7 +8,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 PS1='[\u@\h \W]\$ '
-. "$HOME/.cargo/env"
+#. "$HOME/.cargo/env"
 
 alias l='eza -lbF --icons'
 alias ll='ls -la'

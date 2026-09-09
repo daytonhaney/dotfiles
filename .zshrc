@@ -86,12 +86,10 @@ fi
 # -----------------------------------------------------------------------------
 
 command -v codium >/dev/null 2>&1 && alias code="codium"
-
-if command -v eza >/dev/null 2>&1; then
-  alias la='eza -lbhHigUmuSa --time-style=long-iso --git --color-scale'
-else
-  alias la='ls -lah'
-fi
+alias la='eza -lbhHigUmuSa --time-style=long-iso --git --color-scale'
+alias ll='ls -la'
+alias l='eza -lbF --icons'
+alias lt='eza --tree --level=5'
 
 # -----------------------------------------------------------------------------
 # Interactive tools
